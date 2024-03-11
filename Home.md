@@ -56,7 +56,6 @@ Utilize the imported functionality as needed, adhering to the module's API.
 
 Step 9:run a localhost
 
-![localhost](https://github.com/AASHVIN S/7376222cb501/assets/162563287/ff018d17-ba51-4c83-b066-e56a00
 
 
 ![Screenshot 2024-03-10 140846](https://github.com/aashvin-30/7376222CB501/assets/158592890/f017a7bd-3f61-41a7-b6ef-5587f3297dec)
@@ -65,6 +64,37 @@ Step 9:run a localhost
 
 
 Step 10 :Run the postman application using http:8080/fine-name
+
+
+
+![Screenshot 2024-03-10 141408](https://github.com/aashvin-30/7376222CB501/assets/158592890/5cf8ea13-8423-47f3-99a2-9b33c208168c)
+
+
+Step 11:  create a file name docker file image size
+
+
+
+
+![Screenshot 2024-03-10 154948](https://github.com/aashvin-30/7376222CB501/assets/158592890/3c7f97bc-e6da-4d3d-a931-72cd0cbcec4f)
+
+
+
+
+Step 12 : docker image push comment docker push "docker hub enter your user name" and enter a folder name
+
+
+
+![Screenshot 2024-03-10 161703](https://github.com/aashvin-30/7376222CB501/assets/158592890/22707fab-1601-486b-91ae-232feb4a90cc)
+
+
+
+![Screenshot 2024-03-10 163812](https://github.com/aashvin-30/7376222CB501/assets/158592890/165d4b5e-ffd4-40bc-9445-bc70ff316699)
+
+
+
+
+![Screenshot 2024-03-10 163800](https://github.com/aashvin-30/7376222CB501/assets/158592890/a2b7a7f8-a182-4027-bc6e-92de3c0250f5)
+
 
 
 
