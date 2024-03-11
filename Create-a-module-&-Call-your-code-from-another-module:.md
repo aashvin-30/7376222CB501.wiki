@@ -2,3 +2,4 @@ First I created a module called hello. Inside hello I created practice.go file, 
 
 
 
+![image](https://github.com/aashvin-30/7376222CB501/assets/158592890/0d8d524b-e799-4ff6-bf96-36f2cd7e06ba)
